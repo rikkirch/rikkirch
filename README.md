@@ -1,102 +1,88 @@
+<div align="center">
 
-<!--
-If you like this, give it a ⭐ and copy whatever you want.
-Replace placeholders like YOUR_LINKEDIN, YOUR_EMAIL, etc.
--->
+<!-- Dynamic Typing Header -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+rikkirch+%F0%9F%91%8B;Full+Stack+Developer;Python+%7C+JavaScript+%7C+TypeScript;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
 
-<h1 align="center">Hi, I'm <a href="https://github.com/Budhathoki1">Rikesh Budhathoki</a> 👋</h1>
-<p align="center">
-  <b>IoT & Robotics Enthusiast · Full‑Stack Developer · Data & Tech Innovator</b><br/>
-  Undergraduate Researcher @ SDSU • Member & Media Coordinator, NeSA
-</p>
-
-<p align="center">
-  <a href="https://budhathoki.dev"><img alt="Website" src="https://img.shields.io/badge/Website-budhathoki.dev-informational?style=for-the-badge&logo=google-chrome"></a>
-  <a href="https://www.linkedin.com/in/rikeshbudhathoki/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-rikeshbudhathoki-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="mailto:rikesh.budhathoki@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-rikesh.budhathoki%40example.com-red?style=for-the-badge&logo=gmail"></a>
-</p>
+</div>
 
 ---
 
-## 🧭 About Me
-- 🎓 **B.S. in Computer Science** @ **South Dakota State University** (’27)
-- 🤖 Building a **ROS-based robotic chili‑pepper harvester** (vision + manipulation) on **ROSMASTER X3 Plus / Jetson**
-- 🌱 Learning **ROS2**, **Docker**, **MoveIt**, **CV (YOLO/Depth)**, and **cloud/devops for robotics**
-- 🔭 Research interests: **AI for precision agriculture**, **sensor fusion**, **human‑in‑the‑loop autonomy**
-- ✍️ I enjoy turning complex ideas into clean docs and polished demos.
+## 👨‍💻 About Me
+
+I'm a **Full Stack Developer** currently on a learning journey — building, breaking, and improving with every project.
+
+- 🎓 &nbsp; Student & self-driven learner
+- 🔭 &nbsp; Exploring full-stack development with **Python** and **JavaScript / TypeScript**
+- 🌱 &nbsp; Continuously growing my skills across the stack
+- 💡 &nbsp; I believe in writing clean, maintainable code
+- 📫 &nbsp; Reach me via [GitHub](https://github.com/rikkirch)
 
 ---
 
-## 🧰 Tech & Tools
-<p>
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
-  <!-- Frameworks -->
-  <img src="https://img.shields.io/badge/ROS-Noetic-22314E?logo=ros&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ROS2-Humble-22314E?logo=ros&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MoveIt-3A86FF?logo=robotframework&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white"/>
-  <!-- Platforms & DevOps -->
-  <img src="https://img.shields.io/badge/Jetson-Orin/AGX-76B900?logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ubuntu-20.04/22.04-E95420?logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"/>
-  <!-- Hardware -->
-  <img src="https://img.shields.io/badge/Depth%20Cameras-Intel%20RealSense/Orbbec-0A66C2"/>
-  <img src="https://img.shields.io/badge/LiDAR-2D/3D-00BFB3"/>
-</p>
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Backend & Tools**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
-> Pin these repos in your profile.
+## 📊 GitHub Stats
 
-| Project | What it does | Tech |
-|---|---|---|
-| **Robotic Harvester** | ROS‑based pipeline for detecting + picking chili‑peppers (vision → grasp → pick). | ROS Noetic, MoveIt, YOLO, OpenCV, Jetson |
-| **harvest_ws** | Modular ROS workspace: sensors, arm control, planning, and logging. | ROS, Python/C++, Realsense/Orbbec |
-| **AST_426_Lab** | Remote sensing labs and tooling for precision agriculture. | Python, Jupyter, GDAL |
-| **a4-graphs-rikkirch** | Graph algorithms + visualization exercises. | Java, Jupyter |
-| **Thumb‑to‑Stamp** | Image processing utility for fingerprint cleanup and vectorization. | Python, skimage |
+<div align="center">
 
----
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rikkirch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikkirch&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 
-## 📊 GitHub at a Glance
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Budhathoki1&show_icons=true&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Budhathoki1&hide_border=true" />
-</p>
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Budhathoki1&layout=compact&hide_border=true&langs_count=8" />
-</p>
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=rikkirch&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
-## 🗺️ Current Focus
-- 📦 Containerize dev environments with **Docker** for reproducible robotics builds
-- 🧪 System‑level test plans (STP) for our Software Engineering project
-- 🖥️ Teleop + autonomy mix for the ROSMASTER arm with **MoveIt + planning scene**
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=rikkirch&theme=nord&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
 
 ---
 
-## 📝 Publications & Writing (samples)
-- [Robotic Harvester – Vision & Planning Notes](https://github.com/Budhathoki1/harvest_ws) *(WIP)*
-- [Orbbec Astra / Intel Realsense Setup Guides](https://github.com/Budhathoki1)
-- [ROS Noetic → ROS2 migration checklist](https://github.com/Budhathoki1)
+## 📈 Activity Graph
+
+<div align="center">
+
+[![rikkirch's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rikkirch&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
 
 ---
 
-## 🤝 Connect
-- 💼 LinkedIn: [rikeshbudhathoki](https://www.linkedin.com/in/rikeshbudhathoki/)
-- 🌐 Portfolio: https://budhathoki.dev
-- ✉️ Email: rikesh.budhathoki@example.com
+<div align="center">
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=rikkirch&color=3B82F6&style=flat-square&label=Profile+Views)
 
-<sub>Last updated: 2025‑11‑11 • Visitor badge: <img src="https://komarev.com/ghpvc/?username=Budhathoki1&style=flat-square"/></sub>
+*"The best way to learn is to build."*
+
+</div>
