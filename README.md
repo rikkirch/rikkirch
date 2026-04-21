@@ -17,8 +17,7 @@
 I'm **Rikesh Budhathoki**, a Computer Science student at **South Dakota State University** in Brookings, SD — originally from Ramechhap, Nepal. I'm passionate about **AI**, **computer vision**, and **full-stack development**, and I'm driven by building technical skills that translate into real-world solutions and research.
 
 - 🎓 &nbsp; B.S. Computer Science @ SDSU (2023 – Present)
-- 🔬 &nbsp; Undergraduate Research Assistant — **Machine Vision & Optical Sensor (MVOS) Lab**
-- 🤖 &nbsp; Working with **Computer Vision, ROS, Python, MATLAB, Raspberry Pi**
+- 🤖 &nbsp; Working with **Computer Vision, Python, MATLAB etc.**
 - 🌐 &nbsp; Building full-stack web apps with **PHP, JavaScript, MySQL**
 - 🌱 &nbsp; Currently: Flower Detection with **YOLO + Transfer Learning**
 - 🎯 &nbsp; Goal: Software Engineer & AI Builder contributing to impactful research
@@ -61,26 +60,6 @@ I'm **Rikesh Budhathoki**, a Computer Science student at **South Dakota State Un
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [🏦 PaperTrade Simulator](https://github.com/rikkirch/PaperTrade-Inc) | Co-developed a web-based risk-free trading simulator | PHP · JS · CSS · MySQL |
-| [🌸 Flower Detection (YOLO)](https://github.com/rikkirch/Computer_Pattern_and_Vision_Recognition/tree/main/Assignment/Final%20Project) | Object detection with YOLO + transfer learning on a custom flower dataset from Brookings, SD | Python · YOLO · Roboflow |
-| [🌐 Portfolio Website](https://github.com/rikkirch/portfolio) | Personal portfolio with strong visual hierarchy and responsive design | PHP · JS · CSS · Figma |
-
----
-
-## 💼 Experience
-
-**🔬 Undergraduate Research Assistant** — *MVOS Lab, SDSU* (Dec 2024 – Dec 2025)
-> Computer Vision · ROS · Python · MATLAB · Raspberry Pi · PyTorch · RGB-D Sensors
-
-**📚 Student Tutor** — *Wintrode Student Success Center, SDSU* (Sep 2023 – Dec 2024)
-> C++ · Algebra · Calculus I & II · One-on-one & Group Mentoring
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -112,6 +91,6 @@ I'm **Rikesh Budhathoki**, a Computer Science student at **South Dakota State Un
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rikkirch&color=58A6FF&style=flat-square&label=Profile+Views)
 
-*"From Ramechhap to Brookings — building the future, one project at a time."* 🇳🇵 → 🇺🇸
+*"Building the future, one project at a time."*
 
 </div>
