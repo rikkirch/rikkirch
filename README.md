@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Rikesh+Budhathoki+%F0%9F%91%8B;CS+Student+%40+South+Dakota+State+University;AI+%7C+Computer+Vision+%7C+Full+Stack+Dev;Building+meaningful+things%2C+one+commit+at+a+time)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Rikesh+Budhathoki+%F0%9F%91%8B;CS+Student+%40+South+Dakota+State+University;AI+%7C+Computer+Vision+%7C+Full+Stack+Dev;)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rikeshbudhathoki.netlify.app-blue?style=flat-square&logo=netlify)](https://rikeshbudhathoki.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rikesh--budhathoki-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rikesh-budhathoki-003b5b281/)
