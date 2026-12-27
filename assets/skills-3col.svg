@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 345" role="img">
+<g transform="translate(0 0)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card0-title card0-desc">
+<title id="card0-title">Computer vision</title><desc id="card0-desc">I train models to find objects and trace their outlines. Python, PyTorch, OpenCV.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#deeeea"/>
+<g transform="translate(21 20) scale(.83)" stroke="#236b67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 8V3h5m10 0h5v5m0 8v5h-5M7 21H2v-5M4 12q8-12 16 0-8 12-16 0Z"/><circle cx="12" cy="12" r="2.6"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Computer vision</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I train models to find objects</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">and trace their outlines.</text>
+<rect x="15" y="104" width="59" height="22" rx="7" fill="#deeeea"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#236b67">Python</text><rect x="79" y="104" width="66" height="22" rx="7" fill="#deeeea"/><text x="88" y="119" font-size="12" font-weight="bold" fill="#236b67">PyTorch</text><rect x="150" y="104" width="66" height="22" rx="7" fill="#deeeea"/><text x="159" y="119" font-size="12" font-weight="bold" fill="#236b67">OpenCV</text>
+</g></svg></g>
+<g transform="translate(267 0)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card1-title card1-desc">
+<title id="card1-title">Experiments</title><desc id="card1-desc">I compare training runs and inspect prediction errors. NumPy, Jupyter, Google Colab.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#faebdb"/>
+<g transform="translate(21 20) scale(.83)" stroke="#8b5027" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 2h8M10 2v7L3 19q-1 3 2 3h14q3 0 2-3L14 9V2M7 14q3-2 6 0t5 0"/><circle cx="11" cy="18" r=".65"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Experiments</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I compare training runs and</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">inspect prediction errors.</text>
+<rect x="15" y="104" width="60" height="22" rx="7" fill="#faebdb"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#8b5027">NumPy</text><rect x="80" y="104" width="62" height="22" rx="7" fill="#faebdb"/><text x="89" y="119" font-size="12" font-weight="bold" fill="#8b5027">Jupyter</text><rect x="147" y="104" width="96" height="22" rx="7" fill="#faebdb"/><text x="156" y="119" font-size="12" font-weight="bold" fill="#8b5027">Google Colab</text>
+</g></svg></g>
+<g transform="translate(534 0)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card2-title card2-desc">
+<title id="card2-title">Programming</title><desc id="card2-desc">I write algorithms to find shortest paths in graphs. C++, Java, MATLAB.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#e2ecf5"/>
+<g transform="translate(21 20) scale(.83)" stroke="#385f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Programming</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I write algorithms to find</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">shortest paths in graphs.</text>
+<rect x="15" y="104" width="41" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#385f82">C++</text><rect x="61" y="104" width="45" height="22" rx="7" fill="#e2ecf5"/><text x="70" y="119" font-size="12" font-weight="bold" fill="#385f82">Java</text><rect x="111" y="104" width="68" height="22" rx="7" fill="#e2ecf5"/><text x="120" y="119" font-size="12" font-weight="bold" fill="#385f82">MATLAB</text>
+</g></svg></g>
+<g transform="translate(0 177)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card3-title card3-desc">
+<title id="card3-title">Web interfaces</title><desc id="card3-desc">I build dashboards and forms that work on smaller screens. React, Vite, TypeScript, JavaScript.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#e2ecf5"/>
+<g transform="translate(21 20) scale(.83)" stroke="#385f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M2 9h20M6 6h.2M9 6h.2M9 9v12"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Web interfaces</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I build dashboards and forms</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">that work on smaller screens.</text>
+<rect x="15" y="104" width="51" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#385f82">React</text><rect x="71" y="104" width="40" height="22" rx="7" fill="#e2ecf5"/><text x="80" y="119" font-size="12" font-weight="bold" fill="#385f82">Vite</text><rect x="15" y="131" width="80" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="146" font-size="12" font-weight="bold" fill="#385f82">TypeScript</text><rect x="100" y="131" width="79" height="22" rx="7" fill="#e2ecf5"/><text x="109" y="146" font-size="12" font-weight="bold" fill="#385f82">JavaScript</text>
+</g></svg></g>
+<g transform="translate(267 177)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card4-title card4-desc">
+<title id="card4-title">APIs and databases</title><desc id="card4-desc">I build APIs to store grades and track study sessions. C#, ASP.NET Core, PostgreSQL, MySQL.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#deeeea"/>
+<g transform="translate(21 20) scale(.83)" stroke="#236b67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">APIs and databases</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I build APIs to store grades</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">and track study sessions.</text>
+<rect x="15" y="104" width="34" height="22" rx="7" fill="#deeeea"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#236b67">C#</text><rect x="54" y="104" width="100" height="22" rx="7" fill="#deeeea"/><text x="63" y="119" font-size="12" font-weight="bold" fill="#236b67">ASP.NET Core</text><rect x="15" y="131" width="88" height="22" rx="7" fill="#deeeea"/><text x="24" y="146" font-size="12" font-weight="bold" fill="#236b67">PostgreSQL</text><rect x="108" y="131" width="60" height="22" rx="7" fill="#deeeea"/><text x="117" y="146" font-size="12" font-weight="bold" fill="#236b67">MySQL</text>
+</g></svg></g>
+<g transform="translate(534 177)"><svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="card5-title card5-desc">
+<title id="card5-title">Development tools</title><desc id="card5-desc">I use Git for version control and Docker for local builds. Git, Linux, Docker.</desc><rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#faebdb"/>
+<g transform="translate(21 20) scale(.83)" stroke="#8b5027" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 8 4 4-4 4m7 0h5"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Development tools</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I use Git for version control</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">and Docker for local builds.</text>
+<rect x="15" y="104" width="35" height="22" rx="7" fill="#faebdb"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#8b5027">Git</text><rect x="55" y="104" width="50" height="22" rx="7" fill="#faebdb"/><text x="64" y="119" font-size="12" font-weight="bold" fill="#8b5027">Linux</text><rect x="110" y="104" width="59" height="22" rx="7" fill="#faebdb"/><text x="119" y="119" font-size="12" font-weight="bold" fill="#8b5027">Docker</text>
+</g></svg></g>
+</svg>

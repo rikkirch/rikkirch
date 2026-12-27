@@ -1,4 +1,5 @@
 """Render the three public activity cards using only GitHub's REST API."""
+from card_layout import layouts
 from collections import Counter
 from datetime import datetime
 from html import escape
@@ -168,10 +169,12 @@ def render(data, folder):
         svg = prefix + sep + "\n" + body + "\n</g>\n</svg>\n"
         ElementTree.fromstring(svg)
         result[path] = svg
+    grids = layouts("activity", result.values())
+    result.update({folder / name: svg for name, svg in grids.items()})
     return result
 
 
 if __name__ == "__main__":
     for target, svg in render(collect(), ROOT / "assets").items():
-        if target.read_text() != svg:
+        if not target.exists() or target.read_text() != svg:
             target.write_text(svg)

@@ -14,7 +14,11 @@ I also build **web applications**, from the database and API to the interface. T
 
 ### Languages and tools
 
-<img src="assets/skills-vision.svg" width="258" alt="Computer vision. I train models to find objects and trace their outlines. Python, PyTorch, OpenCV."> <img src="assets/skills-experiments.svg" width="258" alt="Experiments. I compare training runs and inspect prediction errors. NumPy, Jupyter, Google Colab."> <img src="assets/skills-code.svg" width="258" alt="Programming. I write algorithms to find shortest paths in graphs. C++, Java, MATLAB."> <img src="assets/skills-frontend.svg" width="258" alt="Web interfaces. I build dashboards and forms that work on smaller screens. React, Vite, TypeScript, JavaScript."> <img src="assets/skills-backend.svg" width="258" alt="APIs and databases. I build APIs to store grades and track study sessions. C#, ASP.NET Core, PostgreSQL, MySQL."> <img src="assets/skills-dev.svg" width="258" alt="Development tools. I use Git for version control and Docker for local builds. Git, Linux, Docker.">
+<picture>
+  <source media="(max-width: 540px)" srcset="assets/skills-1col.svg">
+  <source media="(max-width: 1023px)" srcset="assets/skills-2col.svg">
+  <img src="assets/skills-3col.svg" width="100%" alt="Computer vision. I train models to find objects and trace their outlines. Python, PyTorch, OpenCV. Experiments. I compare training runs and inspect prediction errors. NumPy, Jupyter, Google Colab. Programming. I write algorithms to find shortest paths in graphs. C++, Java, MATLAB. Web interfaces. I build dashboards and forms that work on smaller screens. React, Vite, TypeScript, JavaScript. APIs and databases. I build APIs to store grades and track study sessions. C#, ASP.NET Core, PostgreSQL, MySQL. Development tools. I use Git for version control and Docker for local builds. Git, Linux, Docker.">
+</picture>
 
 Outside of coding, I enjoy playing soccer, basketball, and video games.
 
@@ -22,4 +26,7 @@ Outside of coding, I enjoy playing soccer, basketball, and video games.
 
 <sub>Public activity · Repositories by primary language · Commits on default branches · Pull requests I opened</sub>
 
-<img src="assets/activity-repositories.svg" width="258" alt="Public repositories by primary language"> <img src="assets/activity-commits.svg" width="258" alt="My three most recent public non-merge commits"> <img src="assets/activity-pulls.svg" width="258" alt="Public pull requests by status, with merged requests counted separately">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/activity-1col.svg">
+  <img src="assets/activity-3col.svg" width="100%" alt="Public repositories by language, recent commits and pull requests by status.">
+</picture>

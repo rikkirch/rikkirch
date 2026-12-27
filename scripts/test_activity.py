@@ -49,3 +49,19 @@ class ActivityTests(unittest.TestCase):
         for svg in app.render((Counter(), [], [0, 0, 0]), app.ROOT / "assets").values():
             ElementTree.fromstring(svg)
             self.assertNotIn("NaN", svg)
+
+class LayoutTests(unittest.TestCase):
+    def test_layouts_match_sources(self):
+        from card_layout import ASSETS, SKILLS, layouts
+        for group, keys in (("skills", SKILLS), ("activity", ("repositories", "commits", "pulls"))):
+            cards = [(ASSETS / f"{group}-{key}.svg").read_text() for key in keys]
+            for name, svg in layouts(group, cards).items():
+                self.assertEqual((ASSETS / name).read_text(), svg)
+                self.assertIn("assets/" + name, (app.ROOT / "README.md").read_text())
+                root = ElementTree.fromstring(svg)
+                self.assertEqual(len(root), len(cards))
+                ids = [el.get("id") for el in root.iter() if el.get("id")]
+                self.assertEqual(len(ids), len(set(ids)))
+                for el in root.iter():
+                    for ref in el.get("aria-labelledby", "").split():
+                        self.assertIn(ref, ids)
