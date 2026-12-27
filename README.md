@@ -4,7 +4,7 @@
 
 I'm a computer science senior at **South Dakota State University** with a minor in mathematics. I grew up in Ramechhap, Nepal, and now live in Brookings, South Dakota.
 
-[Portfolio](https://rikkirch.github.io/) · [LinkedIn](https://www.linkedin.com/in/rikesh-budhathoki-003b5b281/) · [Google Scholar](https://scholar.google.com/citations?user=ZtgDwL0AAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Rikesh-Budhathoki) · [Email](mailto:rikeshhsekir048@gmail.com)
+[![Portfolio](assets/links/portfolio.svg)](https://rikkirch.github.io/) [![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/rikesh-budhathoki-003b5b281/) [![Email](assets/links/email.svg)](mailto:rikeshhsekir048@gmail.com) [![Google Scholar](assets/links/scholar.svg)](https://scholar.google.com/citations?user=ZtgDwL0AAAAJ) [![ResearchGate](assets/links/researchgate.svg)](https://www.researchgate.net/profile/Rikesh-Budhathoki)
 
 ### What I work on
 
@@ -23,4 +23,4 @@ I also build **web applications**, from the database and API to the interface. T
 
 Outside of coding, I enjoy playing soccer, basketball, and video games.
 
-[Browse my repositories](https://github.com/rikkirch?tab=repositories) · [Recent commits](https://github.com/search?q=author%3Arikkirch&type=commits) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Arikkirch&type=pullrequests)
+[![Repositories](assets/links/repositories.svg)](https://github.com/rikkirch?tab=repositories) [![Recent commits](assets/links/commits.svg)](https://github.com/search?q=author%3Arikkirch&type=commits) [![Pull requests](assets/links/pulls.svg)](https://github.com/search?q=is%3Apr+author%3Arikkirch&type=pullrequests)
