@@ -23,4 +23,8 @@ I also build **web applications**, from the database and API to the interface. T
 
 Outside of coding, I enjoy playing soccer, basketball, and video games.
 
-[![Repositories](assets/links/repositories.svg)](https://github.com/rikkirch?tab=repositories) [![Recent commits](assets/links/commits.svg)](https://github.com/search?q=author%3Arikkirch&type=commits) [![Pull requests](assets/links/pulls.svg)](https://github.com/search?q=is%3Apr+author%3Arikkirch&type=pullrequests)
+### On GitHub
+
+<sub>Public activity as of December 27, 2026</sub>
+
+<img src="assets/activity-repositories.svg" width="258" alt="Repositories — 9 public repositories. Four for programming and hardware, two for algorithms, two for web and computer vision, and one for my profile."> <img src="assets/activity-commits.svg" width="258" alt="Recent commits — Dec 27, added profile icons. Nov 28, finished a study planner. Oct 12, refined the dashboard and simplified app startup."> <img src="assets/activity-pulls.svg" width="258" alt="Pull requests — One public pull request opened on Dec 27 to refresh my GitHub profile with a landscape, local icons and a clearer skills overview.">
