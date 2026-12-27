@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="62" viewBox="0 0 206 62">
+  <title>Computer vision — Coursework</title>
+  <rect x=".5" y="2.5" width="203" height="57" rx="11" fill="#edf3f3" stroke="#b5c7cb"/>
+  <g transform="translate(13 21)" stroke="#29736d" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M1 10Q10 -3 19 10Q10 23 1 10Z"/><circle cx="10" cy="10" r="3"/></g>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="43" y="27" font-size="14" font-weight="bold" fill="#243f4b">Computer vision</text>
+    <text x="43" y="45" font-size="12" fill="#46616a">Coursework</text>
+  </g>
+  <path d="M180 26l9-9m-8 0h8v8" fill="none" stroke="#385d6b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+</svg>

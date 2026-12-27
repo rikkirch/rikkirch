@@ -12,7 +12,9 @@ How does a model tell where a mirror ends and the room begins? That's one of the
 
 I also lead a five-person senior design team studying how to remove the influence of selected training data from a shared model. On the software side, I build web apps from the database up to the interface.
 
-**Explore my code** · [Computer vision coursework](https://github.com/rikkirch/Computer_Pattern_and_Vision_Recognition) · [A study planner in C# and React](https://github.com/rikkirch/StudySync) · [Shortest paths in Java](https://github.com/rikkirch/Dijkstra-s_Algorithm)
+#### Explore my code
+
+[![Computer vision — Coursework](assets/links/vision.svg)](https://github.com/rikkirch/Computer_Pattern_and_Vision_Recognition) [![Study planner — C# and React](assets/links/planner.svg)](https://github.com/rikkirch/StudySync) [![Shortest paths — Java](assets/links/paths.svg)](https://github.com/rikkirch/Dijkstra-s_Algorithm)
 
 ### Languages and tools
 
