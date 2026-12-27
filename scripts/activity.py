@@ -51,7 +51,8 @@ def collect(get=api):
         if hit["repository"]["private"] is not False or (hit["author"] or {}).get("login") != OWNER:
             continue
         commit = hit["commit"]
-        subject = " ".join(commit["message"].splitlines()[:1]).strip()
+        subject = " ".join(commit["message"].partition("\n")[0].split())
+        subject = "".join(c for c in subject if not unicodedata.category(c).startswith("C"))
         if not subject or subject == BOT_MESSAGE or hit["sha"] in seen:
             continue
         seen.add(hit["sha"])
@@ -94,6 +95,20 @@ def shorten(value, limit):
     return clean
 
 
+def subject_lines(subject):
+    first = shorten(subject, 205)
+    if not first.endswith("…") or first == subject:
+        return [first]
+    split = first[:-1].rfind(" ")
+    if split < 8:
+        split = len(first) - 1
+    rest = subject[split:].strip()
+    last = shorten(rest, 205)
+    if last != rest and " " in last:
+        last = last.rsplit(" ", 1)[0] + "…"
+    return [subject[:split].strip(), last]
+
+
 def repository_card(languages):
     rows = sorted(languages.items(), key=lambda pair: (-pair[1], pair[0]))
     if len(rows) > 4:
@@ -120,7 +135,8 @@ def commit_card(commits):
         y = 60 + 47*i
         body += dot(22, y, 5, "#f6f8f7") + dot(22, y, 3.6, COLORS[0 if i else 2])
         body += label(36, y+4, date, 11, True, "#46616a")
-        body += label(36, y+22, shorten(subject, 205))
+        for line, words in enumerate(subject_lines(subject)):
+            body += label(36, y+20+line*15, words, 12.5)
     return ". ".join(f"{d} {shorten(s, 480)}" for d,s in commits), body
 
 
