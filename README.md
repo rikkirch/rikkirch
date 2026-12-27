@@ -14,12 +14,7 @@ I also build **web applications**, from the database and API to the interface. T
 
 ### Languages and tools
 
-| Area | What I use |
-| --- | --- |
-| Programming | `Python` `C++` `C#` `TypeScript` `JavaScript` |
-| Computer vision and ML | `PyTorch` `OpenCV` `NumPy` `MATLAB` |
-| Web and databases | `React` `ASP.NET Core` `PostgreSQL` `MySQL` |
-| Development and experiments | `Git` `Linux` `Docker` `Jupyter` `Google Colab` |
+<img src="assets/skills-vision.svg" width="258" alt="Computer vision. I train models to find objects and trace their outlines. Python, PyTorch, OpenCV."> <img src="assets/skills-experiments.svg" width="258" alt="Experiments. I compare training runs and inspect prediction errors. NumPy, Jupyter, Google Colab."> <img src="assets/skills-code.svg" width="258" alt="Programming. I write algorithms to find shortest paths in graphs. C++, Java, MATLAB."> <img src="assets/skills-frontend.svg" width="258" alt="Web interfaces. I build dashboards and forms that work on smaller screens. React, Vite, TypeScript, JavaScript."> <img src="assets/skills-backend.svg" width="258" alt="APIs and databases. I build APIs to store grades and track study sessions. C#, ASP.NET Core, PostgreSQL, MySQL."> <img src="assets/skills-dev.svg" width="258" alt="Development tools. I use Git for version control and Docker for local builds. Git, Linux, Docker.">
 
 Outside of coding, I enjoy playing soccer, basketball, and video games.
 
