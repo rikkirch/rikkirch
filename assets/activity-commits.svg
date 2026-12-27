@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="214" viewBox="0 0 258 214" role="img" aria-labelledby="title description">
+<title id="title">Recent commits</title>
+<desc id="description">Dec 27, added profile icons. Nov 28, finished a study planner. Oct 12, refined the dashboard and simplified app startup.</desc>
+<rect x=".5" y=".5" width="257" height="213" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<g transform="translate(17 14)" stroke="#29736d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="10" cy="11" r="5"/><path d="M1 11h4m10 0h4"/></g>
+<text x="47" y="31" font-size="17" font-weight="bold" fill="#233e49">Recent commits</text>
+<path d="M22 59V168" stroke="#b8cbc9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="60" r="5" fill="#f6f8f7"/><circle cx="22" cy="60" r="3.6" fill="#ba6c35"/><text x="36" y="64" font-size="11" font-weight="bold" fill="#46616a">DEC 27</text><text x="36" y="82" font-size="13" font-weight="normal" fill="#233e49">Added custom profile icons</text><circle cx="22" cy="107" r="5" fill="#f6f8f7"/><circle cx="22" cy="107" r="3.6" fill="#29736d"/><text x="36" y="111" font-size="11" font-weight="bold" fill="#46616a">NOV 28</text><text x="36" y="129" font-size="13" font-weight="normal" fill="#233e49">Finished the study planner</text><circle cx="22" cy="154" r="5" fill="#f6f8f7"/><circle cx="22" cy="154" r="3.6" fill="#29736d"/><text x="36" y="158" font-size="11" font-weight="bold" fill="#46616a">OCT 12</text><text x="36" y="176" font-size="13" font-weight="normal" fill="#233e49">Refined the dashboard and</text><text x="36" y="193" font-size="13" font-weight="normal" fill="#233e49">simplified app startup</text>
+</g>
+</svg>
