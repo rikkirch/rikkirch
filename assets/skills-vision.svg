@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="title desc">
+<title id="title">Computer vision</title><desc id="desc">I train models to find objects and trace their outlines. Python, PyTorch, OpenCV.</desc>
+<rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#deeeea"/>
+<g transform="translate(21 20) scale(.83)" stroke="#236b67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 8V3h5m10 0h5v5m0 8v5h-5M7 21H2v-5M4 12q8-12 16 0-8 12-16 0Z"/><circle cx="12" cy="12" r="2.6"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Computer vision</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I train models to find objects</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">and trace their outlines.</text>
+<rect x="15" y="104" width="59" height="22" rx="7" fill="#deeeea"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#236b67">Python</text><rect x="79" y="104" width="66" height="22" rx="7" fill="#deeeea"/><text x="88" y="119" font-size="12" font-weight="bold" fill="#236b67">PyTorch</text><rect x="150" y="104" width="66" height="22" rx="7" fill="#deeeea"/><text x="159" y="119" font-size="12" font-weight="bold" fill="#236b67">OpenCV</text>
+</g></svg>
