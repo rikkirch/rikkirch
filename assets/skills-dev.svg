@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="title desc">
+<title id="title">Development tools</title><desc id="desc">I use Git for version control and Docker for local builds. Git, Linux, Docker.</desc>
+<rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#faebdb"/>
+<g transform="translate(21 20) scale(.83)" stroke="#8b5027" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 8 4 4-4 4m7 0h5"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Development tools</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I use Git for version control</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">and Docker for local builds.</text>
+<rect x="15" y="104" width="35" height="22" rx="7" fill="#faebdb"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#8b5027">Git</text><rect x="55" y="104" width="50" height="22" rx="7" fill="#faebdb"/><text x="64" y="119" font-size="12" font-weight="bold" fill="#8b5027">Linux</text><rect x="110" y="104" width="59" height="22" rx="7" fill="#faebdb"/><text x="119" y="119" font-size="12" font-weight="bold" fill="#8b5027">Docker</text>
+</g></svg>
