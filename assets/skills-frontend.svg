@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="title desc">
+<title id="title">Web interfaces</title><desc id="desc">I build dashboards and forms that work on smaller screens. React, Vite, TypeScript, JavaScript.</desc>
+<rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#e2ecf5"/>
+<g transform="translate(21 20) scale(.83)" stroke="#385f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M2 9h20M6 6h.2M9 6h.2M9 9v12"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Web interfaces</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I build dashboards and forms</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">that work on smaller screens.</text>
+<rect x="15" y="104" width="51" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#385f82">React</text><rect x="71" y="104" width="40" height="22" rx="7" fill="#e2ecf5"/><text x="80" y="119" font-size="12" font-weight="bold" fill="#385f82">Vite</text><rect x="15" y="131" width="80" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="146" font-size="12" font-weight="bold" fill="#385f82">TypeScript</text><rect x="100" y="131" width="79" height="22" rx="7" fill="#e2ecf5"/><text x="109" y="146" font-size="12" font-weight="bold" fill="#385f82">JavaScript</text>
+</g></svg>
