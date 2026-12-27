@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="42" viewBox="0 0 151 42">
+  <title>ResearchGate</title>
+  <rect x=".5" y="2.5" width="148" height="37" rx="10" fill="#edf3f3" stroke="#b5c7cb"/>
+  <g transform="translate(13 11)" stroke="#385d6b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><text x="0" y="17" font-size="18" font-family="Georgia,serif" stroke="none" fill="#22635f">R</text><text x="11" y="9" font-size="11" font-family="Georgia,serif" stroke="none" fill="#22635f">G</text></g>
+  <text x="41" y="26" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="bold" fill="#243f4b">ResearchGate</text>
+  
+</svg>
