@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="title desc">
+<title id="title">Programming</title><desc id="desc">I write algorithms to find shortest paths in graphs. C++, Java, MATLAB.</desc>
+<rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#e2ecf5"/>
+<g transform="translate(21 20) scale(.83)" stroke="#385f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Programming</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I write algorithms to find</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">shortest paths in graphs.</text>
+<rect x="15" y="104" width="41" height="22" rx="7" fill="#e2ecf5"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#385f82">C++</text><rect x="61" y="104" width="45" height="22" rx="7" fill="#e2ecf5"/><text x="70" y="119" font-size="12" font-weight="bold" fill="#385f82">Java</text><rect x="111" y="104" width="68" height="22" rx="7" fill="#e2ecf5"/><text x="120" y="119" font-size="12" font-weight="bold" fill="#385f82">MATLAB</text>
+</g></svg>

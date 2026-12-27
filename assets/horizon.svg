@@ -1,0 +1,55 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 176" width="1080" height="176" role="img" aria-labelledby="title">
+<title id="title">From the mountains of Nepal to the South Dakota prairie at sunset</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .cloud { animation: drift 4.9s ease-in-out both }
+ .flock { animation: soar 4.9s ease-in-out both }
+ .rotor { animation: turn 4.9s ease-out both }
+}
+@keyframes drift { to { transform:translateX(19px) } }
+@keyframes soar { to { transform:translate(43px,-8px) } }
+@keyframes turn { to { transform:rotate(136deg) } }
+</style>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9db4c2"/><stop offset=".49" stop-color="#f6d9bb"/><stop offset=".83" stop-color="#ffbd83"/></linearGradient>
+ <linearGradient id="field" x2="1" y2="0"><stop stop-color="#344b56"/><stop offset=".58" stop-color="#997665"/><stop offset="1" stop-color="#cf9257"/></linearGradient>
+ <clipPath id="edge"><rect width="1080" height="176" rx="15"/></clipPath>
+ <path id="pine" d="M0 0l-4 11 2-1-5 10 4-1-6 11 8-2v6h2v-6l8 2-6-11 4 1-5-10 2 1Z"/>
+ <path id="bird" d="M0 0q5-1 9 4 3-6 10-6-6 2-10 9Q5 2 0 0"/>
+ <path id="blade" d="M0 0L-1-11-4-22 4-23 2-11Z"/>
+ <g id="fan"><use xlink:href="#blade"/><use xlink:href="#blade" transform="rotate(22.5)"/><use xlink:href="#blade" transform="rotate(45)"/><use xlink:href="#blade" transform="rotate(67.5)"/></g>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1080" height="176" fill="url(#sky)"/>
+ <circle cx="675" cy="100" r="53" fill="#fff1ca" opacity=".23"/>
+ <circle cx="675" cy="100" r="36" fill="#fff6d8"/>
+ <g class="cloud" fill="#fff4df" opacity=".58">
+  <path d="M260 38l69-4q33-13 73-3l28 1 87 6ZM377 44l108-2 86 3ZM31 23l61-2 46 3ZM706 57l79-6q41-12 70-3l48 2 34 6ZM856 28l79-5 51 4 74 3ZM553 87l63-4 71 3Z"/>
+ </g>
+ <path fill="#b2978b" d="M0 81L95 45 213 87 300 53 333 69 352 62 417 92 447 81 481 97 519 91 561 106 602 99 676 122 766 103 842 117 972 94 1080 107V176H0Z"/>
+ <path fill="#778996" d="M0 68L44 42 61 51 84 38 126 67 181 15 202 35 219 41 255 75 275 68 305 84 322 80 350 91 379 86 461 121 573 137H0Z"/>
+ <path fill="#455e70" d="M181 15L202 35 219 41 255 75 275 68 305 84 355 112 252 107 201 70 216 89 175 57ZM84 38L126 67 98 94 94 60Z"/>
+ <path fill="#fff3dc" d="M101 88L181 15 202 35 219 41 243 64 216 49 207 51 190 34 197 53 182 42 154 75 164 46 140 66 143 59ZM11 64L44 42 61 51 84 38 109 58 83 46 67 64 69 53 58 59 43 49Z"/>
+ <path fill="#556e7a" d="M0 78L37 66 72 78 95 72 132 92 161 80 199 95 232 85 258 99 290 92 348 112 406 109 531 143H0Z"/>
+ <path fill="#b78564" d="M320 140Q459 100 557 119T737 122Q845 101 937 118T1080 116V176H320Z"/>
+ <path fill="url(#field)" d="M0 89Q71 86 170 119T360 129Q471 119 589 138T817 127T1080 115V176H0Z"/>
+ <path fill="#e7ae6d" d="M498 138Q620 160 781 135T1080 121Q975 117 822 143T498 138Z"/>
+ <g fill="#354853">
+  <path d="M710 139v-12l13-9 14 9v11ZM738 137v-11h26v8ZM772 135v-19q6-9 12 0v18Z"/>
+  <path fill="#74574c" d="M723 118h32l12 9h-30Z"/>
+  <path fill="#fcd095" d="M719 138v-8h8v8ZM746 129h5v4h-5Z"/>
+ </g>
+ <g transform="translate(897 69)" fill="#293c46">
+  <path d="M-2 0l-10 72h3L0 8 9 72h3L2 0ZM0 1l33-4 9-7v16l-11-5Z"/>
+  <path d="M-8 63L6 42-3 26H3L-6 42 8 63ZM-7 30H7" fill="none" stroke="#293c46" stroke-width="1.6"/>
+  <g class="rotor"><use xlink:href="#fan"/><use xlink:href="#fan" transform="rotate(90)"/><use xlink:href="#fan" transform="rotate(180)"/><use xlink:href="#fan" transform="rotate(270)"/><circle r="16" fill="none" stroke="#293c46"/><circle r="3"/></g>
+ </g>
+ <g fill="#263e4b">
+  <path d="M0 103Q86 104 186 136T394 151Q484 138 605 162L737 176H0Z"/>
+  <use xlink:href="#pine" transform="translate(6 51) scale(2)"/><use xlink:href="#pine" transform="translate(29 77) scale(1.2)"/><use xlink:href="#pine" transform="translate(55 44) scale(2.35)"/><use xlink:href="#pine" transform="translate(78 78) scale(1.3)"/><use xlink:href="#pine" transform="translate(108 66) scale(1.9)"/><use xlink:href="#pine" transform="translate(130 87) scale(1.35)"/><use xlink:href="#pine" transform="translate(152 101)"/><use xlink:href="#pine" transform="translate(182 95) scale(1.4)"/><use xlink:href="#pine" transform="translate(205 117)"/><use xlink:href="#pine" transform="translate(234 123)"/>
+  <path d="M640 176Q775 156 875 143T1080 132V176Z"/>
+  <g class="flock"><use xlink:href="#bird" transform="translate(474 72) scale(.67)"/><use xlink:href="#bird" transform="translate(498 57)"/><use xlink:href="#bird" transform="translate(528 67) scale(.8)"/><use xlink:href="#bird" transform="translate(551 55) scale(.55)"/></g>
+ </g>
+ <path d="M932 141l-1-15m32 12v-18m40 16v-23m50 22l2-30m-130 27l155-20" stroke="#273e48" stroke-width="2.6"/>
+</g>
+</svg>

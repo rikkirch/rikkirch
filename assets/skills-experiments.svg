@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="168" viewBox="0 0 258 168" role="img" aria-labelledby="title desc">
+<title id="title">Experiments</title><desc id="desc">I compare training runs and inspect prediction errors. NumPy, Jupyter, Google Colab.</desc>
+<rect x=".5" y=".5" width="257" height="167" rx="15" fill="#f6f8f7" stroke="#c2d1d2"/>
+<rect x="15" y="14" width="32" height="32" rx="10" fill="#faebdb"/>
+<g transform="translate(21 20) scale(.83)" stroke="#8b5027" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 2h8M10 2v7L3 19q-1 3 2 3h14q3 0 2-3L14 9V2M7 14q3-2 6 0t5 0"/><circle cx="11" cy="18" r=".65"/></g>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="36" font-size="17" font-weight="bold" fill="#233e49">Experiments</text>
+<text x="16" y="68" font-size="14" font-weight="normal" fill="#374f59">I compare training runs and</text><text x="16" y="86" font-size="14" font-weight="normal" fill="#374f59">inspect prediction errors.</text>
+<rect x="15" y="104" width="60" height="22" rx="7" fill="#faebdb"/><text x="24" y="119" font-size="12" font-weight="bold" fill="#8b5027">NumPy</text><rect x="80" y="104" width="62" height="22" rx="7" fill="#faebdb"/><text x="89" y="119" font-size="12" font-weight="bold" fill="#8b5027">Jupyter</text><rect x="147" y="104" width="96" height="22" rx="7" fill="#faebdb"/><text x="156" y="119" font-size="12" font-weight="bold" fill="#8b5027">Google Colab</text>
+</g></svg>

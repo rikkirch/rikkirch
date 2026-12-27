@@ -1,0 +1,60 @@
+name: Refresh public profile activity
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [profile/simplify-readme]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - 'scripts/*activity*.py'
+      - 'scripts/card_layout.py'
+      - 'README.md'
+      - 'assets/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-activity-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts
+      - run: python3 scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-profile-preview
+          path: assets/activity-*.svg
+          retention-days: 7
+
+  refresh:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main' && github.repository == 'rikkirch/rikkirch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts
+      - run: python3 scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish changed cards only
+        run: |
+          git add -- assets/activity-{repositories,commits,pulls,1col,3col}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh public profile cards'
+          git push origin HEAD:main
