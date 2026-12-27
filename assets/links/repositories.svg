@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="36" viewBox="0 0 137 36">
+  <title>Repositories</title>
+  <rect x=".5" y="2.5" width="134" height="31" rx="16" fill="#f3f6f7" stroke="#b5c7cb"/>
+  <g transform="translate(13 8)" stroke="#385d6b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 15V4q0-2 2-2h10v13H6a1.7 1.7 0 0 0 0 3h10M8 5v5l2-1.5 2 1.5V5"/></g>
+  <text x="41" y="23" font-family="Arial, Liberation Sans, sans-serif" font-size="13" font-weight="bold" fill="#243f4b">Repositories</text>
+  
+</svg>
