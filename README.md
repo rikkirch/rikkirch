@@ -1,3 +1,5 @@
+![Mountains in Nepal give way to the South Dakota prairie at sunset](assets/horizon.svg)
+
 ## Hey, I'm Rikesh!
 
 I'm a computer science senior at **South Dakota State University** with a minor in mathematics. I grew up in Ramechhap, Nepal, and now live in Brookings, South Dakota.
