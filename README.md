@@ -20,6 +20,6 @@ Outside of coding, I enjoy playing soccer, basketball, and video games.
 
 ### On GitHub
 
-<sub>Public activity as of December 27, 2026</sub>
+<sub>Public activity · Repositories by primary language · Commits on default branches · Pull requests I opened</sub>
 
-<img src="assets/activity-repositories.svg" width="258" alt="Repositories — 9 public repositories. Four for programming and hardware, two for algorithms, two for web and computer vision, and one for my profile."> <img src="assets/activity-commits.svg" width="258" alt="Recent commits — Dec 27, added profile icons. Nov 28, finished a study planner. Oct 12, refined the dashboard and simplified app startup."> <img src="assets/activity-pulls.svg" width="258" alt="Pull requests — One public pull request opened on Dec 27 to refresh my GitHub profile with a landscape, local icons and a clearer skills overview.">
+<img src="assets/activity-repositories.svg" width="258" alt="Public repositories by primary language"> <img src="assets/activity-commits.svg" width="258" alt="My three most recent public non-merge commits"> <img src="assets/activity-pulls.svg" width="258" alt="Public pull requests by status, with merged requests counted separately">
