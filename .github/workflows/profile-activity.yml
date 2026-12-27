@@ -9,7 +9,8 @@ on:
       - '.github/workflows/profile-activity.yml'
       - 'scripts/*activity*.py'
       - 'scripts/card_layout.py'
-      - 'assets/activity-*.svg'
+      - 'README.md'
+      - 'assets/**'
 
 permissions:
   contents: read
